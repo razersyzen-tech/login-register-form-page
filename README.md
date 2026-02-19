@@ -1,19 +1,23 @@
 # Animated Login & Register Form
 
-
-
 A sleek and responsive authentication UI built using \*\*HTML, CSS, and JavaScript\*\*.  
 
 Designed with smooth transitions, animated backgrounds, and a modern glass-style interface.
 
 
-
 ---
 
+## Demo
+
+https://animated-responsive-login-register-form-8ncrsbm4o.vercel.app/
+
+---
 
 ## 📸 Screenshot
 
 ![App Preview](screenshot.png)
+
+---
 
 
 ## ✨ Features
