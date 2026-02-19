@@ -1,4 +1,4 @@
-\# Animated Login \& Register Form
+# Animated Login & Register Form
 
 
 
@@ -16,19 +16,19 @@ Designed with smooth transitions, animated backgrounds, and a modern glass-style
 ![App Preview](screenshot.png)
 
 
-\## ✨ Features
+## ✨ Features
 
-\- Animated toggle between Login and Register forms
+- Animated toggle between Login and Register forms
 
-\- Minimal JavaScript logic
+- Minimal JavaScript logic
 
-\- Glassmorphism UI design
+- Glassmorphism UI design
 
-\- Responsive layout for mobile and desktop
+- Responsive layout for mobile and desktop
 
-\- Smooth input label animations
+- Smooth input label animations
 
-\- Modern color palette and typography
+- Modern color palette and typography
 
 
 
@@ -36,7 +36,7 @@ Designed with smooth transitions, animated backgrounds, and a modern glass-style
 
 
 
-\## 📁 Project Structure
+## 📁 Project Structure
 
 project-folder/
 
@@ -56,7 +56,7 @@ project-folder/
 
 
 
-\## 🚀 Getting Started
+## 🚀 Getting Started
 
 1\. Download or clone the repository
 
@@ -72,17 +72,17 @@ No build tools or dependencies required.
 
 
 
-\## 🛠 Technologies Used
+## 🛠 Technologies Used
 
-\- HTML5
+- HTML5
 
-\- CSS3
+- CSS3
 
-\- JavaScript (Vanilla)
+- JavaScript (Vanilla)
 
-\- Boxicons Icon Library
+- Boxicons Icon Library
 
-\- Google Fonts
+- Google Fonts
 
 
 
@@ -90,15 +90,15 @@ No build tools or dependencies required.
 
 
 
-\## 📱 Responsive Design
+## 📱 Responsive Design
 
 The layout adapts automatically for:
 
-\- Desktop screens
+- Desktop screens
 
-\- Tablets
+- Tablets
 
-\- Mobile devices
+- Mobile devices
 
 
 
@@ -106,7 +106,7 @@ The layout adapts automatically for:
 
 
 
-\## 📜 License
+## 📜 License
 
 This project is licensed under the MIT License — see the LICENSE file for details.
 
@@ -116,7 +116,9 @@ This project is licensed under the MIT License — see the LICENSE file for deta
 
 
 
-\## 👨‍💻 Author
+## 👨‍💻 Author
+
+Sultan Achmad
 
 Developed for UI practice and front-end experimentation.
 
